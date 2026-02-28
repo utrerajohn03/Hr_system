@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+body {
+    background: #eef1f5;
+}
+
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background: #1f2937;
+    color: #fff;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 22px;
+}
+
+.sidebar a {
+    display: block;
+    color: #d1d5db;
+    text-decoration: none;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: #374151;
+    color: #fff;
+}
+
+.main {
+    flex: 1;
+    padding: 25px;
+}
+
+.header {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #1f2937;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+    width: 100%;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #1f2937;
+}
+
+button {
+    background: #1f2937;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #33435b;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background: #1f2937;
+    color: #ffffff;
+    text-align: left;
+    padding: 12px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #374151;
+}
+
+table tr:hover {
+    background: #f9fafb;
+}
+
+table a {
+    margin-right: 8px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.card p {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    font-size: 13px;
+    text-decoration: none;
+    border-radius: 5px;
+    color: #fff;
+    margin: 2px;
+}
+
+.btn-view {
+    background-color: #1f2937;
+}
+
+.btn-view:hover {
+    background-color: #33435b;
+}
+
+.btn-edit {
+    background-color: #1f2937;
+}
+
+.btn-edit:hover {
+    background-color: #33435b;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+}
+
+.btn-delete:hover {
+    background-color: #33435b;
+}
+
+.btn-disabled {
+    background-color: #9ca3af;
+    cursor: default;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+    .main {
+        padding: 15px;
+    }
+}
